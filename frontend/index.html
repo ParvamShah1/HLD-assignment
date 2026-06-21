@@ -39,7 +39,7 @@
     .brand .kt { font-size:12px; letter-spacing:.16em; text-transform:uppercase;
                  color:var(--soft); font-weight:600; }
     .brand .nm { font-size:18px; font-weight:700; letter-spacing:-0.01em; }
-    h1 { font-size: 34px; font-weight: 800; letter-spacing: -0.03em; margin: 6px 0 8px;
+    h1 { font-size: 34px; font-weight: 800; letter-spacing: -0.03em; margin: 6px 0 26px;
          background:linear-gradient(120deg,#fff 20%, #b9c4ff 60%, var(--acc2));
          -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
     .sub { color: var(--mut); font-size: 14px; line-height:1.5; margin-bottom: 26px; max-width:60ch; }
@@ -140,17 +140,6 @@
     </div>
 
     <h1>Search suggestions, instantly.</h1>
-    <div class="sub">A distributed autocomplete service that suggests popular queries as you
-      type — served from a sharded cache backed by an in-memory trie, with write-back batching
-      and recency-aware trending.</div>
-
-    <div class="chips">
-      <span class="chip">⚡ <b>trie</b> top-k</span>
-      <span class="chip">🧩 consistent <b>hashing</b></span>
-      <span class="chip">🗃️ <b>3-node</b> Redis cache</span>
-      <span class="chip">✍️ write-back <b>batching</b></span>
-      <span class="chip">📈 recency <b>trending</b></span>
-    </div>
 
     <div class="searchbar">
       <div class="field">
@@ -176,8 +165,6 @@
       <h2><span class="dot"></span> Trending now</h2>
       <div id="trending"></div>
     </div>
-
-    <div class="foot">routing: <code id="ringnode">consistent-hash ring · 150 vnodes/node</code></div>
   </div>
 
   <script src="/static/app.js"></script>
